@@ -12,6 +12,6 @@ else if (password.length < 6) {
 alert("Password must be at least 6 characters long.");
 }
 
-//check in database 
- alert("Login again");
+//check in database
+    alert("Login again");
 });
